@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+*.log
+logs/
+wandb/
+tensorboard/
+
+# Dataset and checkpoints (这些在上级目录，不需要上传)
+# 注意：dataset/ 和 checkpoints/ 在上级目录，不在 RGA-Net 目录内
+
+# Model outputs
+RGANet/
+*.png
+*.jpg
+*.jpeg
+
+# Environment
+.env
+venv/
+env/
+.venv
+
+# Config backups
+*.bak
+config.yml.bak
