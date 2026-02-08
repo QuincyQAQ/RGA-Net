@@ -70,19 +70,21 @@ dataset/
 Place the `dataset` and `checkpoints` folders at the same level as the `RGA-Net` project directory:
 
 ```
+
 .
-├── dataset/                    # Dataset directory (与 RGA-Net 同级)
+├── dataset/                    # Dataset directory (same level as RGA-Net)
 │   └── DesmokeData/
 │       ├── train/
 │       └── test/
-├── checkpoints/                # Checkpoint directory (与 RGA-Net 同级)
+├── checkpoints/                # Checkpoint directory (same level as RGA-Net)
 │   ├── Model_DesmokeData.pth
 │   └── Model_LSD3K.pth
-└── RGA-Net/                    # Project code (上传到 GitHub)
+└── RGA-Net/                    # Project source code (uploaded to GitHub)
     ├── train.py
     ├── test.py
     ├── config.yml
     └── ...
+
 ```
 
 ### 3. Pre-trained Models
@@ -94,7 +96,7 @@ Download pre-trained checkpoints from:
 After downloading, place the checkpoint files in the `checkpoints/` directory (at the same level as `RGA-Net`):
 
 ```bash
-# 在 RGA-Net 的上一级目录创建 checkpoints 文件夹
+# Create the checkpoints directory at the same level as RGA-Net
 mkdir -p ../checkpoints
 # Copy downloaded .pth files to ../checkpoints/
 ```
